@@ -1,9 +1,27 @@
-Hi, I'm Raphaël (VertOurs), a developer from France.
+<div align="center">
 
-Former Java developer, now building small Linux desktop apps in Python and Rust (GTK4 / libadwaita), with the help of Claude.
+# Hi, I'm Raphaël 👋
 
-Current projects:
-- [Rature](https://github.com/VertOurs/Rature): a simple daily task list for GNOME
-- [Conque](https://github.com/VertOurs/conque): a quick setup script for a ready-to-use zsh
+**Linux desktop apps for GNOME and KDE · Learning RPM packaging for Mageia**
 
-Currently learning RPM packaging for Mageia.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![GTK4](https://img.shields.io/badge/GTK4-4A86CF?style=for-the-badge&logo=gtk&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt_QML-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Flatpak](https://img.shields.io/badge/Flatpak-4A90D9?style=for-the-badge&logo=flatpak&logoColor=white)
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+![Mageia](https://img.shields.io/badge/Mageia-2397D4?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-555555?style=for-the-badge&logo=openjdk&logoColor=white)
+
+</div>
+
+### 🛠️ Projects
+
+- 📝 **[Rature](https://github.com/VertOurs/Rature)**: a simple daily task list for GNOME (Python, GTK4 / libadwaita)
+- 🐚 **[Conque](https://github.com/VertOurs/conque)**: one script for a ready-to-use zsh, on most Linux distributions
+
+### 🌱 About me
+
+- 🇫🇷 Based in France, former Java backend developer
+- 🐧 On the Linux desktop every day: GNOME, KDE Plasma, NixOS, Mageia
+- 🤖 I code with the help of Claude, and I say so in my projects
