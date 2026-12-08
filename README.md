@@ -24,4 +24,4 @@
 
 - 🇫🇷 Based in France, former Java backend developer
 - 🐧 On the Linux desktop every day: GNOME, KDE Plasma, NixOS, Mageia
-- 🤖 I code with the help of Claude, and I say so in my projects
+- 🤖 I code with Claude
