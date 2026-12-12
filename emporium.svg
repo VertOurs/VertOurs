@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Emporium</title>
+  <defs>
+    <linearGradient id="panneau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2397D4"/>
+      <stop offset="1" stop-color="#16609E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bulles (clin d'oeil au chaudron de Mageia) -->
+  <g fill="#A8D6EE">
+    <circle cx="105" cy="57" r="6"/>
+    <circle cx="136" cy="44" r="9"/>
+    <circle cx="154" cy="63" r="6"/>
+  </g>
+
+  <!-- Liseré clair pour rester lisible sur fond sombre -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="16">
+      <line x1="37" y1="36" x2="37" y2="219"/>
+      <path d="M37 95 Q37 81 51 81 L199 81 A20 20 0 1 0 179 61 A10 10 0 0 0 189 71"/>
+    </g>
+    <g stroke-width="8">
+      <line x1="94" y1="81" x2="94" y2="130"/>
+      <line x1="166" y1="81" x2="166" y2="130"/>
+      <circle cx="94" cy="96" r="6"/>
+      <circle cx="94" cy="110" r="6"/>
+      <circle cx="166" cy="96" r="6"/>
+      <circle cx="166" cy="110" r="6"/>
+    </g>
+  </g>
+
+  <!-- Potence en fer forgé -->
+  <circle cx="196" cy="60" r="8" fill="#626979"/>
+  <g fill="none" stroke="#141E36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="37" y1="36" x2="37" y2="219"/>
+    <path d="M37 95 Q37 81 51 81 L199 81 A20 20 0 1 0 179 61 A10 10 0 0 0 189 71"/>
+  </g>
+
+  <!-- Chaînes -->
+  <g fill="none" stroke="#141E36" stroke-width="4" stroke-linecap="round">
+    <line x1="94" y1="81" x2="94" y2="130"/>
+    <line x1="166" y1="81" x2="166" y2="130"/>
+    <circle cx="94" cy="96" r="6"/>
+    <circle cx="94" cy="110" r="6"/>
+    <circle cx="166" cy="96" r="6"/>
+    <circle cx="166" cy="110" r="6"/>
+  </g>
+
+  <!-- Panneau -->
+  <rect x="68" y="128" width="126" height="94" rx="22" fill="#141E36"/>
+  <rect x="68" y="128" width="126" height="88" rx="22" fill="url(#panneau)"/>
+
+  <!-- Symbole : paquet (cube plein) -->
+  <g stroke="#141E36" stroke-width="3" stroke-linejoin="round">
+    <polygon points="131,146 155,159 131,172 107,159" fill="#FFFFFF"/>
+    <polygon points="107,159 131,172 131,200 107,187" fill="#A8D6EE"/>
+    <polygon points="131,172 155,159 155,187 131,200" fill="#7DBBE0"/>
+  </g>
+</svg>
