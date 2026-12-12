@@ -19,12 +19,12 @@
 
 #### 🚧 In active development (may be unstable)
 
-- 📝 **[Rature](https://github.com/VertOurs/Rature)**: a simple daily task list for GNOME (Python, GTK4 / libadwaita)
-- 🛍️ **[Emporium](https://github.com/VertOurs/Emporium)**: a software center for KDE Plasma, RPM and Flatpak (Qt / QML, based on KDE Discover)
+- <img src="https://raw.githubusercontent.com/VertOurs/Rature/main/data/icons/hicolor/scalable/apps/io.github.vertours.Rature.svg" width="20"> **[Rature](https://github.com/VertOurs/Rature)**: a simple daily task list for GNOME (Python, GTK4 / libadwaita)
+- <img src="https://raw.githubusercontent.com/VertOurs/Emporium/Main/logo.png" width="20"> **[Emporium](https://github.com/VertOurs/Emporium)**: a software center for KDE Plasma, RPM and Flatpak (Qt / QML, based on KDE Discover)
 
 #### 🔧 Maintenance mode
 
-- 🚲 **[Bougeotte](https://github.com/VertOurs/bougeotte)**: track your desk elliptical bike sessions on GNOME (Python, GTK4 / libadwaita)
+- <img src="https://raw.githubusercontent.com/VertOurs/bougeotte/main/data/icons/hicolor/scalable/apps/io.github.vertours.Bougeotte.svg" width="20"> **[Bougeotte](https://github.com/VertOurs/bougeotte)**: track your desk elliptical bike sessions on GNOME (Python, GTK4 / libadwaita)
 - 🐚 **[Conque](https://github.com/VertOurs/conque)**: one script for a ready-to-use zsh, on most Linux distributions
 
 ### 🌱 About me
