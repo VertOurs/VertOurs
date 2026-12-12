@@ -20,7 +20,7 @@
 #### 🚧 In active development (may be unstable)
 
 - <img src="https://raw.githubusercontent.com/VertOurs/Rature/main/data/icons/hicolor/scalable/apps/io.github.vertours.Rature.svg" width="20"> **[Rature](https://github.com/VertOurs/Rature)**: a simple daily task list for GNOME (Python, GTK4 / libadwaita)
-- <img src="https://raw.githubusercontent.com/VertOurs/Emporium/Main/logo.png" width="20"> **[Emporium](https://github.com/VertOurs/Emporium)**: a software center for KDE Plasma, RPM and Flatpak (Qt / QML, based on KDE Discover)
+- <img src="emporium.svg" width="20"> **[Emporium](https://github.com/VertOurs/Emporium)**: a software center for KDE Plasma, RPM and Flatpak (Qt / QML, based on KDE Discover)
 
 #### 🔧 Maintenance mode
 
