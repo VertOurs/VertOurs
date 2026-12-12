@@ -17,7 +17,14 @@
 
 ### 🛠️ Projects
 
+#### 🚧 In active development (may be unstable)
+
 - 📝 **[Rature](https://github.com/VertOurs/Rature)**: a simple daily task list for GNOME (Python, GTK4 / libadwaita)
+- 🛍️ **[Emporium](https://github.com/VertOurs/Emporium)**: a software center for KDE Plasma, RPM and Flatpak (Qt / QML, based on KDE Discover)
+
+#### 🔧 Maintenance mode
+
+- 🚲 **[Bougeotte](https://github.com/VertOurs/bougeotte)**: track your desk elliptical bike sessions on GNOME (Python, GTK4 / libadwaita)
 - 🐚 **[Conque](https://github.com/VertOurs/conque)**: one script for a ready-to-use zsh, on most Linux distributions
 
 ### 🌱 About me
