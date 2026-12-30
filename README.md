@@ -24,7 +24,6 @@
 
 #### 🔧 Maintenance mode
 
-- <img src="https://raw.githubusercontent.com/VertOurs/bougeotte/main/data/icons/hicolor/scalable/apps/io.github.vertours.Bougeotte.svg" width="20"> **[Bougeotte](https://github.com/VertOurs/bougeotte)**: track your desk elliptical bike sessions on GNOME (Python, GTK4 / libadwaita)
 - 🐚 **[Conque](https://github.com/VertOurs/conque)**: one script for a ready-to-use zsh, on most Linux distributions
 
 ### 🌱 About me
